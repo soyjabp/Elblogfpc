@@ -1,10 +1,10 @@
 {
-"id": "/ElblogFPC/",
+"id": "/Elblogfpc/",
   "name": "EBFPC - Toda la emoción del FPC",
   "short_name": "EBFPC",
   "description": "El Blog del FPC es un espacio dedicado al fútbol profesional colombiano. Un lugar para conocer, explorar y seguir de cerca a los equipos, sus competiciones, resultados y todo lo que hace especial al FPC.",
-  "start_url": "/ElblogFPC/",
-  "scope": "/ElblogFPC/",
+  "start_url": "/Elblogfpc/",
+  "scope": "/Elblogfpc/",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone"],
   "orientation": "portrait",
